@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h1>Your Dopamine Profile</h1>
+    <p>Rate each statement from 1 (strongly disagree) to 5 (strongly agree).</p>
+  </div>
+
+  <form action="{{ url_for('result') }}" method="post">
+    {% for axis, qlist in questions.items() %}
+      <div class="card">
+        <h2>{{ axis.replace("_", " ").title() }}</h2>
+        {% for q in qlist %}
+          <div class="question">
+            <label>
+              {{ q.text }}
+            </label>
+            <select name="{{ axis }}_{{ loop.index0 }}" required>
+              <option value="">-- choose --</option>
+              <option value="1">1 - Strongly disagree</option>
+              <option value="2">2 - Disagree</option>
+              <option value="3">3 - Neutral</option>
+              <option value="4">4 - Agree</option>
+              <option value="5">5 - Strongly agree</option>
+            </select>
+          </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
+
+    <button type="submit">Get my type →</button>
+  </form>
+{% endblock %}

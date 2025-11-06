@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h1>Your Result</h1>
+    <p>Your dopamine code is:</p>
+    <h2>{{ code }}</h2>
+  </div>
+
+  {% if archetype %}
+    <div class="card">
+      <p class="badge">{{ archetype.element }}</p>
+      <h2>{{ archetype.symbol }} {{ archetype.archetype }}</h2>
+      <p><em>{{ archetype.tagline }}</em></p>
+      <p>{{ archetype.description }}</p>
+
+      <h3>Strengths</h3>
+      <ul>
+        {% for s in archetype.strengths %}
+          <li>{{ s }}</li>
+        {% endfor %}
+      </ul>
+
+      <h3>Growth edges</h3>
+      <ul>
+        {% for g in archetype.growth_edges %}
+          <li>{{ g }}</li>
+        {% endfor %}
+      </ul>
+
+      <h3>Ideal environments</h3>
+      <ul>
+        {% for e in archetype.ideal_environments %}
+          <li>{{ e }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% else %}
+    <div class="card">
+      <p>We couldn't match your exact code ({{ code }}) to an archetype. You may need to add it to <code>data.types</code>.</p>
+    </div>
+  {% endif %}
+
+  <div class="card">
+    <h3>Raw scores</h3>
+    <ul>
+      {% for axis, score in axis_scores.items() %}
+        <li>{{ axis }}: {{ score }} ({{ axis_levels[axis] }})</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <p><a href="{{ url_for('quiz') }}">↩︎ Take it again</a></p>
+{% endblock %}

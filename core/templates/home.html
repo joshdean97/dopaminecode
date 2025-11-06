@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h1>Dopamine Code 🔬</h1>
+    <p>
+      Every brain runs on chemistry.  
+      <strong>The Dopamine Code</strong> translates cutting-edge neuroscience and genetics into a simple idea:
+      <em>how your brain chases reward, handles stress, and adapts to change</em>.
+    </p>
+    <p>
+      Instead of a vague personality quiz, this system is inspired by real biological pathways —
+      specifically the genes that control dopamine, serotonin, and neuroplasticity.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>The Science (Made Simple)</h2>
+    <p>
+      Dopamine isn’t just the “pleasure chemical.”  
+      It’s the motivation and learning signal that tells your brain <em>“that mattered — do it again.”</em>
+      How intensely you feel it depends on a few key genes:
+    </p>
+
+    <ul>
+      <li>
+        <strong>DRD4</strong> – The <em>novelty receptor</em>.  
+        People with longer versions (like the <code>7R</code> allele) need more excitement or change to feel alive.
+      </li>
+      <li>
+        <strong>DRD2</strong> – The <em>reward receptor</em>.  
+        Fewer receptors (A1 variant) means normal rewards hit less hard, so you crave bigger goals or experiences.
+      </li>
+      <li>
+        <strong>COMT</strong> – The <em>stress regulator</em>.  
+        It breaks down dopamine in your prefrontal cortex — the part of your brain that focuses and plans.
+        Fast COMT types perform better under pressure; slow COMT types process emotion more deeply.
+      </li>
+      <li>
+        <strong>MAOA</strong> – The <em>emotional fuse</em>.  
+        This enzyme clears serotonin and dopamine. Low-activity types feel things more intensely and react faster.
+      </li>
+      <li>
+        <strong>BDNF</strong> – The <em>neuroplasticity gene</em>.  
+        It decides how quickly your brain grows new connections. High BDNF types adapt fast; low types learn through repetition and reflection.
+      </li>
+    </ul>
+
+    <p>
+      These genes don’t define you — they set your baseline.  
+      <strong>Epigenetics</strong> (your lifestyle, stress, diet, and habits) tune how they express.
+      That’s why meditation, exercise, and even social connection can literally reprogram your reward system.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>The 6 Dopamine Archetypes</h2>
+    <p>
+      Your unique blend of dopamine drive, reward sensitivity, stress response, and adaptability shapes your archetype.
+      Each reflects a different way of finding meaning, motivation, and flow:
+    </p>
+    <ul>
+      <li><strong>🔥 The Seeker</strong> — Passionate, intense, purpose-hungry.</li>
+      <li><strong>🌍 The Explorer</strong> — Curious, adventurous, thrives on change.</li>
+      <li><strong>🧱 The Strategist</strong> — Steady, analytical, mastery-oriented.</li>
+      <li><strong>💧 The Alchemist</strong> — Emotional, creative, turns chaos into art.</li>
+      <li><strong>⚙️ The Operator</strong> — Grounded, disciplined, gets things done.</li>
+      <li><strong>🌿 The Integrator</strong> — Balanced, empathetic, connects people and ideas.</li>
+    </ul>
+
+    <p>
+      You’ll get a breakdown of your core drive, emotional tone, and ideal environments —
+      all grounded in neuroscience but written like a mirror, not a lab report.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>How It Works</h2>
+    <ol>
+      <li>You’ll rate short statements about focus, motivation, stress, and adaptability.</li>
+      <li>Your answers are scored along four axes (Drive, Reward, Stress, Adaptability).</li>
+      <li>Those axes generate a code — your <strong>Dopamine Signature</strong>.</li>
+      <li>That code maps to one of six core archetypes from neuroscience-inspired models.</li>
+    </ol>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>Ready?</h2>
+    <p><a href="{{ url_for('quiz') }}"><button>Take the Dopamine Quiz →</button></a></p>
+  </div>
+{% endblock %}
